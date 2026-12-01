@@ -24,7 +24,6 @@
   --muted: #9A9186;
   --muted-2: #7D756B;
   --paper: #EFE5CB;
-  --paper-2: #E6DFCC;
   --ink: #22201C;
   --line: rgba(236, 229, 216, .14);
   --pad-x: clamp(20px, 5.5vw, 80px);
@@ -186,19 +185,7 @@ img { max-width: 100%; height: auto; }
 .quote { font-family: 'Courier Prime', monospace; font-size: 24px; line-height: 1.4; margin: 40px 0 0; padding-top: 24px; border-top: 1px solid rgba(236,229,216,.2); max-width: 420px; }
 .consequences__text .lead { font-size: 16px; line-height: 1.6; max-width: 440px; margin-top: 18px; }
 .paper-wrap { flex: 1 1 520px; display: flex; justify-content: center; }
-.paper { width: min(600px, 100%); background: var(--paper-2); color: #1D1B18; padding: 26px 30px 30px; transform: rotate(-3deg); box-shadow: 0 50px 90px rgba(0,0,0,.7); font-family: 'Old Standard TT', serif; }
-.paper__mast { display: flex; justify-content: space-between; align-items: center; gap: 10px; border-bottom: 3px double #1D1B18; padding-bottom: 8px; }
-.paper__box { border: 1px solid #1D1B18; font-size: 10px; padding: 5px 6px; text-transform: uppercase; text-align: center; line-height: 1.3; }
-.paper__name { font-weight: 700; font-size: clamp(22px, 3vw, 34px); white-space: nowrap; }
-.paper__dateline { display: flex; justify-content: space-between; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; padding: 5px 0; border-bottom: 1px solid #1D1B18; }
-.paper__headline { font-size: clamp(40px, 5vw, 64px); text-align: center; margin: 14px 0 6px; line-height: .9; }
-.paper__sub { font-size: 17px; text-align: center; padding-bottom: 12px; border-bottom: 1px solid #1D1B18; }
-.paper__cols { display: flex; gap: 16px; margin-top: 14px; }
-.paper__col { flex: 1; font-size: 11px; line-height: 1.45; text-align: justify; }
-.paper__kicker { border: 2px solid #1D1B18; text-align: center; font-size: 20px; padding: 8px 4px; margin-bottom: 10px; font-weight: 800; }
-.paper figure { flex: 1.4; margin: 0; }
-.paper figure img { width: 100%; display: block; border: 1px solid #1D1B18; }
-.paper figcaption { font-style: italic; font-size: 11px; text-align: center; margin-top: 4px; }
+.paper { display: block; width: min(680px, 100%); height: auto; filter: drop-shadow(0 40px 60px rgba(0,0,0,.65)); }
 
 /* Devlog */
 .devlog-home { border-bottom: 1px solid rgba(236,229,216,.1); }
@@ -423,15 +410,6 @@ img { max-width: 100%; height: auto; }
   .consequences .wrap { padding-top: 80px; padding-bottom: 88px; gap: 48px; }
   .consequences h2 { font-size: 54px; }
   .quote { font-size: 20px; margin-top: 28px; }
-  .paper { padding: 16px 16px 20px; transform: rotate(-2deg); }
-  .paper__box { font-size: 8px; padding: 3px 4px; }
-  .paper__name { font-size: 18px; }
-  .paper__dateline { font-size: 8px; letter-spacing: .04em; }
-  .paper__dateline span:last-child { display: none; }
-  .paper__headline { font-size: 34px; }
-  .paper__sub { font-size: 14px; }
-  .paper__cols { flex-direction: column-reverse; gap: 12px; }
-  .paper__kicker { font-size: 17px; }
 
   .devlog-home .wrap { padding-top: 72px; padding-bottom: 72px; }
   .post-card h3 { font-size: 28px; }
