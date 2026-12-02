@@ -274,16 +274,16 @@ img { max-width: 100%; height: auto; }
 .studio__link { margin-top: 30px; height: 52px; padding: 0 24px; border: 1.5px solid #1A1815; color: #1A1815; display: inline-flex; align-items: center; font-weight: 700; font-size: 15px; }
 .studio__link:hover { color: #000000; }
 
-/* Partners */
+/* Partners: same two columns as About us, so the texts line up */
 .partners { background: #EEE8DC; color: #1A1815; }
-.partners .wrap { padding-top: 56px; padding-bottom: 88px; border-top: 1px solid rgba(26,24,21,.25); }
+.partners .wrap { padding-top: 72px; padding-bottom: 96px; border-top: 1px solid rgba(26,24,21,.25); display: flex; flex-wrap: wrap; gap: 64px; align-items: center; }
 .partners .sec-label { color: #6B6458; }
-.partner { display: flex; flex-wrap: wrap; align-items: center; gap: 28px 56px; margin-top: 36px; }
-.partner__logo { flex: none; display: block; }
-.partner__logo img { display: block; width: 280px; height: auto; }
+.partner__logo { flex: 0 1 380px; width: 380px; max-width: 100%; display: flex; justify-content: center; }
+.partner__logo img { display: block; width: 280px; max-width: 100%; height: auto; }
 .partner__logo:hover img { opacity: .75; }
+.partner__body { flex: 1 1 460px; }
 .partners__title { font-family: 'Old Standard TT', serif; font-weight: 700; font-size: clamp(36px, 4vw, 56px); line-height: 1.05; margin: 16px 0 0; }
-.partner__text { flex: 1 1 360px; max-width: 600px; margin: 0; font-family: 'Old Standard TT', serif; font-size: 20px; line-height: 1.5; color: #2C2823; }
+.partner__text { max-width: 600px; margin: 20px 0 0; font-family: 'Old Standard TT', serif; font-size: 20px; line-height: 1.5; color: #2C2823; }
 
 /* Footer */
 .footer__press { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding: 64px 0; border-bottom: 1px solid var(--line); }
@@ -444,7 +444,8 @@ img { max-width: 100%; height: auto; }
   .studio__logo { width: 200px; flex-basis: 200px; }
   .studio p { font-size: 18px; }
   .team div { flex-basis: 100%; }
-  .partners .wrap { padding-top: 40px; padding-bottom: 64px; }
+  .partners .wrap { padding-top: 48px; padding-bottom: 64px; gap: 28px; }
+  .partner__logo { width: auto; flex-basis: auto; justify-content: flex-start; }
   .partner__logo img { width: 220px; }
   .partner__text { font-size: 18px; }
 
