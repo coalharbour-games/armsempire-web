@@ -282,7 +282,9 @@ img { max-width: 100%; height: auto; }
 .partner__logo { flex: none; display: block; }
 .partner__logo img { display: block; width: 280px; height: auto; }
 .partner__logo:hover img { opacity: .75; }
-.partner__text { flex: 1 1 360px; max-width: 600px; margin: 0; font-family: 'Old Standard TT', serif; font-size: 20px; line-height: 1.5; color: #2C2823; }
+.partner__body { flex: 1 1 360px; max-width: 600px; }
+.partner__role { color: var(--accent); font-weight: 600; }
+.partner__text { margin: 10px 0 0; font-family: 'Old Standard TT', serif; font-size: 20px; line-height: 1.5; color: #2C2823; }
 
 /* Footer */
 .footer__press { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding: 64px 0; border-bottom: 1px solid var(--line); }
