@@ -23,7 +23,7 @@
 <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/assets/js/main.js?v=85675676" defer></script>
-<link rel="stylesheet" href="/assets/css/style.css?v=ace18fcc">
+<link rel="stylesheet" href="/assets/css/style.css?v=0b802442">
 </head>
 <body data-page="home">
 <!--@sprite-->
@@ -96,6 +96,8 @@
 <figure class="shot"><a href="/media/gallery/02-product-design-1920.jpg" data-lightbox data-caption="B / Product design"><img src="/media/gallery/02-product-design-640.jpg" alt="Product design" width="640" height="360" loading="lazy"></a><figcaption class="m">B / Product design</figcaption></figure>
 <figure class="shot"><a href="/media/gallery/03-supply-contracts-1920.jpg" data-lightbox data-caption="C / Supply contracts"><img src="/media/gallery/03-supply-contracts-640.jpg" alt="Supply contracts" width="640" height="360" loading="lazy"></a><figcaption class="m">C / Supply contracts</figcaption></figure>
 <figure class="shot"><a href="/media/gallery/04-a-client-calls-1920.jpg" data-lightbox data-caption="D / A client calls"><img src="/media/gallery/04-a-client-calls-640.jpg" alt="A client calls" width="640" height="360" loading="lazy"></a><figcaption class="m">D / A client calls</figcaption></figure>
+<figure class="shot"><a href="/media/gallery/05-red-numbers-1920.jpg" data-lightbox data-caption="E / Red numbers"><img src="/media/gallery/05-red-numbers-640.jpg" alt="Red numbers" width="640" height="360" loading="lazy"></a><figcaption class="m">E / Red numbers</figcaption></figure>
+<figure class="shot"><a href="/media/gallery/06-blood-diamonds-1920.jpg" data-lightbox data-caption="F / Blood diamonds"><img src="/media/gallery/06-blood-diamonds-640.jpg" alt="Blood diamonds" width="640" height="360" loading="lazy"></a><figcaption class="m">F / Blood diamonds</figcaption></figure>
 <!--/@gallery-home-->
   </div>
 <!--@gallery-more-->
@@ -242,7 +244,8 @@
 
 <section class="sec studio" id="studio" aria-labelledby="studio-title">
   <div class="wrap">
-    <img class="studio__logo" src="/assets/img/coal-harbour-games.jpg" alt="Coal Harbour Games logo" width="760" height="760" loading="lazy">
+    <a class="studio__logo" href="https://coalharbour.games/" data-link="studio" data-needs="studio"><img src="/assets/img/coal-harbour-games.jpg" alt="Coal Harbour Games" width="760" height="760" loading="lazy"></a>
+    <img class="studio__logo" src="/assets/img/coal-harbour-games.jpg" alt="Coal Harbour Games logo" width="760" height="760" loading="lazy" data-needs="!studio" hidden>
     <div class="studio__text">
       <div class="m sec-label">About us</div>
       <h2 id="studio-title">Stories worth exploring</h2>
@@ -252,7 +255,7 @@
         <div><strong>Jakub Beczányi</strong><span class="m">Art and design</span></div>
         <div><strong>Pavel Medek</strong><span class="m">Marketing and PR</span></div>
       </div>
-      <a class="studio__link" href="https://coalharbour.games/" data-link="studio" data-needs="studio">Visit the studio ↗</a>
+      <a class="visit-link" href="https://coalharbour.games/" data-link="studio" data-needs="studio">Visit the studio ↗</a>
     </div>
   </div>
 </section>
@@ -264,6 +267,7 @@
       <div class="m sec-label">Partners</div>
       <h2 class="partners__title" id="partners-title">Official localization partner</h2>
       <p class="partner__text">Context Heroes brings expertise in video game localization to Arms Empire, helping us reach players across the globe.</p>
+      <a class="visit-link" href="https://www.contextheroes.com/">Visit Context Heroes ↗</a>
     </div>
   </div>
 </section>

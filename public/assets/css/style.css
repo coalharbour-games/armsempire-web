@@ -262,7 +262,8 @@ img { max-width: 100%; height: auto; }
 /* Studio */
 .studio { background: #EEE8DC; color: #1A1815; }
 .studio .wrap { padding-top: 100px; padding-bottom: 100px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center; }
-.studio__logo { flex: 0 1 380px; width: 380px; max-width: 100%; mix-blend-mode: multiply; }
+.studio__logo { flex: 0 1 380px; width: 380px; max-width: 100%; mix-blend-mode: multiply; display: block; }
+.studio__logo img { display: block; width: 100%; height: auto; }
 .studio__text { flex: 1 1 460px; }
 .studio .sec-label { color: #6B6458; }
 .studio h2 { font-family: 'Old Standard TT', serif; font-weight: 700; font-size: clamp(36px, 4vw, 56px); line-height: 1.05; margin: 16px 0 0; }
@@ -271,8 +272,8 @@ img { max-width: 100%; height: auto; }
 .team div { flex: 1 1 200px; padding: 14px 0; border-bottom: 1px solid #1A1815; }
 .team strong { display: block; font-family: 'Old Standard TT', serif; font-size: 20px; }
 .team .m { color: #6B6458; font-size: 11px; margin-top: 4px; display: block; }
-.studio__link { margin-top: 30px; height: 52px; padding: 0 24px; border: 1.5px solid #1A1815; color: #1A1815; display: inline-flex; align-items: center; font-weight: 700; font-size: 15px; }
-.studio__link:hover { color: #000000; }
+.visit-link { margin-top: 30px; height: 52px; padding: 0 24px; border: 1.5px solid #1A1815; color: #1A1815; display: inline-flex; align-items: center; font-weight: 700; font-size: 15px; }
+.visit-link:hover { color: #000000; }
 
 /* Partners: same two columns as About us, so the texts line up */
 .partners { background: #EEE8DC; color: #1A1815; }
@@ -280,7 +281,7 @@ img { max-width: 100%; height: auto; }
 .partners .sec-label { color: #6B6458; }
 .partner__logo { flex: 0 1 380px; width: 380px; max-width: 100%; display: flex; justify-content: center; }
 .partner__logo img { display: block; width: 280px; max-width: 100%; height: auto; }
-.partner__logo:hover img { opacity: .75; }
+a.studio__logo:hover, .partner__logo:hover img { opacity: .75; }
 .partner__body { flex: 1 1 460px; }
 .partners__title { font-family: 'Old Standard TT', serif; font-weight: 700; font-size: clamp(36px, 4vw, 56px); line-height: 1.05; margin: 16px 0 0; }
 .partner__text { max-width: 600px; margin: 20px 0 0; font-family: 'Old Standard TT', serif; font-size: 20px; line-height: 1.5; color: #2C2823; }
