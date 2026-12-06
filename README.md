@@ -101,6 +101,8 @@ them off, or the privacy page is no longer accurate.
 public/                the website (Cloudflare serves this folder)
   index.html           homepage
   gallery/  devlog/  privacy/  404.html
+  sitemap.xml          written by the build: every page with a canonical address
+  robots.txt           points search engines to the sitemap
   assets/              css, js, fonts (OFL, see fonts/README.txt), images
 content/devlog/        devlog articles in Markdown
 screenshots/           source images of the gallery

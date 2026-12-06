@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from aebuild import devlog, gallery, links, overlay, pages
+from aebuild import devlog, gallery, links, overlay, pages, sitemap
 from aebuild.common import PUBLIC, ROOT, BuildError, has_block, replace_block, write_if_changed
 
 
@@ -26,6 +26,7 @@ def build():
     sources.update(articles)
 
     changed = []
+    indexable = []
     for path, page in sources.items():
         page = pages.apply_partials(page)
         for name, content in blocks.items():
@@ -35,6 +36,11 @@ def build():
         page = pages.finish(page)
         if write_if_changed(path, page):
             changed.append(path.relative_to(ROOT).as_posix())
+        # An empty devlog is hidden everywhere on the site, so search engines should not get it either.
+        if has_devlog or not path.is_relative_to(PUBLIC / "devlog"):
+            indexable.append(page)
+    if sitemap.write(sitemap.addresses(indexable)):
+        changed.append(sitemap.PATH.relative_to(ROOT).as_posix())
     return changed
 
 
