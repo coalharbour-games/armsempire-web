@@ -207,6 +207,35 @@
     });
   }
 
+  function initStickyNav() {
+    var header = document.querySelector('.page-header');
+    var links = {};
+    header.querySelectorAll('.nav__links a[data-nav]').forEach(function (a) { links[a.getAttribute('data-nav')] = a; });
+    var sections = document.body.getAttribute('data-page') !== 'home' ? [] :
+      Array.prototype.filter.call(document.querySelectorAll('#game, main section[id]'), function (s) { return !s.hidden; });
+    var current = null;
+    var queued = false;
+    function update() {
+      queued = false;
+      header.classList.toggle('is-stuck', window.scrollY > 4);
+      // A section counts as current once its top passes a line a quarter down the screen, so short sections still get their turn.
+      var line = header.offsetHeight + window.innerHeight / 4;
+      var active = null;
+      sections.forEach(function (s) { if (s.getBoundingClientRect().top <= line) active = s.getAttribute('data-nav-for') || s.id; });
+      var link = links[active] || null;
+      if (link === current) return;
+      if (current) current.removeAttribute('aria-current');
+      if (link) link.setAttribute('aria-current', 'location');
+      current = link;
+    }
+    function queue() {
+      if (!queued) { queued = true; requestAnimationFrame(update); }
+    }
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    update();
+  }
+
   function initMenu() {
     var nav = document.querySelector('.nav');
     var toggle = nav && nav.querySelector('.nav__toggle');
@@ -228,6 +257,7 @@
     });
   }
 
+  initStickyNav();
   initMenu();
   initDecline();
   initLightbox();

@@ -27,6 +27,7 @@
   --ink: #22201C;
   --line: rgba(236, 229, 216, .14);
   --pad-x: clamp(20px, 5.5vw, 80px);
+  --bar-h: 93px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -83,7 +84,7 @@ img { max-width: 100%; height: auto; }
 .nav__links { display: flex; gap: 30px; flex-wrap: wrap; margin-right: auto; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
 .nav__links a { color: var(--text-2); padding-bottom: 4px; border-bottom: 2px solid transparent; }
 .nav__links a:hover { color: var(--text); }
-[data-page="home"] .nav a[data-nav="game"],
+[data-page="home"] .nav a[aria-current],
 [data-page="gallery"] .nav a[data-nav="pictures"],
 [data-page="devlog"] .nav a[data-nav="devlog"] { color: var(--text); border-bottom-color: var(--accent); }
 .nav__side { display: flex; gap: 12px; align-items: center; font-size: 14px; font-weight: 600; }
@@ -98,10 +99,15 @@ img { max-width: 100%; height: auto; }
 .nav.is-open .nav__bars { background: transparent; }
 .nav.is-open .nav__bars::before { transform: translateY(6px) rotate(45deg); }
 .nav.is-open .nav__bars::after { transform: translateY(-6px) rotate(-45deg); }
-.page-header { border-bottom: 1px solid var(--line); }
+.page-header { position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: 1px solid var(--line); transition: background-color .25s, border-color .25s; }
+/* --bar-h is the height of the sticky menu; the hero slides under it and anchors stop below it. */
+.page-header--over { margin-bottom: calc(-1 * var(--bar-h)); }
+.js .page-header--over:not(.is-stuck) { background: transparent; border-bottom-color: transparent; }
+.hero__inner { padding-top: var(--bar-h); }
+section[id], #game, #main, #press { scroll-margin-top: var(--bar-h); }
 .nav__home { display: inline-flex; align-items: center; margin: -8px 4px -8px 0; }
 .nav__home img { height: 34px; width: auto; display: block; }
-[data-page="home"] .nav__home { display: none; }
+.js [data-page="home"] .page-header:not(.is-stuck) .nav__home { display: none; }
 
 /* Hero */
 .hero { position: relative; min-height: 880px; overflow: hidden; display: flex; flex-direction: column; }
@@ -354,7 +360,7 @@ a.studio__logo:hover, .partner__logo:hover img { opacity: .75; }
 
 /* Phone */
 @media (max-width: 760px) {
-  :root { --pad-x: 20px; }
+  :root { --pad-x: 20px; --bar-h: 73px; }
   body { padding-bottom: 76px; }
 
   .nav { padding: 16px 0; gap: 12px; }
@@ -370,7 +376,7 @@ a.studio__logo:hover, .partner__logo:hover img { opacity: .75; }
   .nav__links a[hidden] { display: none; }
   .nav__links .nav__menu-only { display: block; }
   .nav__links .nav__menu-only[hidden] { display: none; }
-  [data-page="home"] .nav a[data-nav="game"],
+  [data-page="home"] .nav a[aria-current],
   [data-page="gallery"] .nav a[data-nav="pictures"],
   [data-page="devlog"] .nav a[data-nav="devlog"] { border-bottom-color: rgba(236,229,216,.1); box-shadow: inset 3px 0 0 var(--accent); padding-left: 12px; }
   .nav__side { margin-left: auto; }

@@ -22,8 +22,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
-<script src="/assets/js/main.js?v=85675676" defer></script>
-<link rel="stylesheet" href="/assets/css/style.css?v=0b802442">
+<script>document.documentElement.classList.add('js');</script>
+<script src="/assets/js/main.js?v=4743c1ae" defer></script>
+<link rel="stylesheet" href="/assets/css/style.css?v=57e1b3d6">
 </head>
 <body data-page="home">
 <!--@sprite-->
@@ -31,11 +32,9 @@
 <!--/@sprite-->
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="hero">
-  <img class="hero__img" src="/assets/img/hero-general.jpg" alt="The general, a valued customer" width="901" height="1080">
-  <div class="hero__shade" aria-hidden="true"></div>
-  <div class="hero__inner wrap">
-    <!--@nav-->
+<header class="page-header page-header--over">
+  <div class="wrap">
+<!--@nav-->
 <nav class="nav" aria-label="Main">
   <a class="nav__home" href="/" aria-label="Arms Empire home"><img src="/assets/img/logo.webp" alt="" width="56" height="34"></a>
   <div class="nav__links" id="site-menu">
@@ -55,6 +54,12 @@
   </div>
 </nav>
 <!--/@nav-->
+  </div>
+</header>
+<header class="hero">
+  <img class="hero__img" src="/assets/img/hero-general.jpg" alt="The general, a valued customer" width="901" height="1080">
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__inner wrap">
     <div class="hero__body" id="game">
       <div class="m hero__meta"><span>A Coal Harbour Games production</span><span aria-hidden="true">/</span><span>Windows · macOS · Linux</span><span aria-hidden="true">/</span><span>Coming to Steam</span></div>
       <img class="hero__logo" src="/assets/img/logo.webp" alt="Arms Empire: Profit of War" width="680" height="413">
@@ -260,7 +265,7 @@
   </div>
 </section>
 
-<section class="sec partners" id="partners" aria-labelledby="partners-title">
+<section class="sec partners" id="partners" data-nav-for="studio" aria-labelledby="partners-title">
   <div class="wrap">
     <a class="partner__logo" href="https://www.contextheroes.com/"><img src="/assets/img/partners/context-heroes.svg" alt="Context Heroes" width="280" height="102" loading="lazy"></a>
     <div class="partner__body">
